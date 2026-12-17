@@ -225,11 +225,6 @@ a.stp:hover{box-shadow:var(--sh2);translate:0 -4px}
 .cta h3{font-size:clamp(18px,2vw,23px);font-weight:600;line-height:1.35}
 .cta .btn{margin-top:16px;width:100%}
 .rib{position:absolute;left:50%;bottom:-26px;margin-left:-36px;width:72px;height:26px;background:var(--red);clip-path:polygon(0 0,100% 0,100% 100%,50% 70%,0 100%)}
-.dock{position:fixed;left:0;right:0;bottom:0;z-index:40;background:#fff;box-shadow:0 -6px 24px rgba(30,30,50,.14);display:flex;justify-content:center;align-items:center;gap:16px;padding:9px max(16px,env(safe-area-inset-right,0px)) calc(9px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));transform:translateY(110%);transition:transform .3s}
-.dock.show{transform:none}
-.dock p{font-size:13px;color:var(--mute);font-weight:600;line-height:1.2}
-.dock p b{display:block;font-size:20px;color:var(--red);font-weight:800}
-.dock .btn{min-height:46px;padding:0 22px;font-size:14px}
 footer{padding-block:28px calc(28px + 66px);text-align:center;font-size:13px;color:var(--mute)}
 footer a{color:var(--ink);font-weight:700;transition:color .2s}footer a:hover{color:var(--red)}
 footer .brand{justify-content:center;margin-bottom:8px;color:var(--ink);text-align:left}
@@ -325,7 +320,7 @@ mark{background:linear-gradient(transparent 56%,#FFE08A 56%) 0 0/100% 100% no-re
 @keyframes pulse{0%,72%,100%{box-shadow:0 0 0 0 rgba(227,10,23,.0),0 10px 24px rgba(227,10,23,.28);scale:1}80%{scale:1.035}90%{box-shadow:0 0 0 14px rgba(227,10,23,0),0 10px 24px rgba(227,10,23,.28);scale:1}74%{box-shadow:0 0 0 0 rgba(227,10,23,.45),0 10px 24px rgba(227,10,23,.28)}}
 .pulse{animation:pulse 4.6s ease-in-out infinite}
 .pulse:hover{animation-play-state:paused}
-footer{padding-block:28px calc(28px + 66px)}
+footer{padding-block:28px}
 
 @media(max-width:560px){
   .exams{grid-template-columns:minmax(0,1fr);gap:8px}
@@ -415,6 +410,19 @@ footer{padding-block:28px calc(28px + 66px)}
 .bt .ic{font-size:20px;color:var(--red);margin-top:1px}
 @media(max-width:600px){.try{grid-template-columns:minmax(0,1fr);text-align:center}.bk{margin:0 auto}.bt{justify-content:center;text-align:left}}
 @media(max-width:480px){.wc{padding:18px 10px}.wc-r{flex-wrap:nowrap;gap:5px}.wc-r>i{font-size:16px}.wc-b{min-width:0;padding:10px 7px 8px;border-radius:10px}.wc-b b{font-size:20px}.wc-b small{font-size:10.5px}}
+
+
+.ba{display:grid;gap:12px;max-width:980px;margin:clamp(20px,3vw,30px) auto 0}
+.br{display:grid;grid-template-columns:minmax(0,1fr) 32px minmax(0,1fr);align-items:center;gap:14px;background:#fff;border-radius:14px;box-shadow:var(--sh);padding:16px 20px;transition:box-shadow .25s,translate .25s}
+.br:hover{box-shadow:var(--sh2);translate:0 -4px}
+.br p{font-size:14.5px;line-height:1.45;color:var(--ink2)}
+.br b{display:block;font-size:13px;font-weight:800;color:var(--ink2);margin-bottom:3px}
+.br .now{color:var(--ink);font-weight:600}
+.br .now b{color:var(--red)}
+.br .ar{width:28px;height:28px;color:var(--red)}
+@media(max-width:640px){.br{grid-template-columns:minmax(0,1fr);gap:8px;padding:16px}.br .ar{transform:rotate(90deg)}}
+
+.gal.two.tall .brw img{aspect-ratio:1100/570;object-fit:cover;object-position:top}
 </style>
 </head>
 <body>
@@ -471,10 +479,10 @@ footer{padding-block:28px calc(28px + 66px)}
   <div class="wrap">
     <div class="hero-g">
       <div class="hero-t">
-        <a class="btn y gift" href="https://t.me/timur_turkish" target="_blank" rel="noopener" data-ev="book_top"><svg class="ic"><use href="#i-file"/></svg>Забрать книгу бесплатно</a>
+        <a class="btn y gift" href="https://drive.google.com/file/d/1kASCBp178-6MiF6_MY_X_81BlbwrA0sf/view" target="_blank" rel="noopener" data-ev="book_top"><svg class="ic"><use href="#i-file"/></svg>Забрать книгу бесплатно</a>
         <h1>Турецкий <em>проще, чем кажется</em>: читается как пишется, нет рода и артиклей</h1>
         <div class="lead"><i></i><p>Объясняю турецкий на русском, <mark>просто как конструктор.</mark></p></div>
-        <a class="btn r big buy pulse" href="https://t.me/timur_turkish" target="_blank" rel="noopener" data-ev="buy_hero">Получить доступ<svg class="ic"><use href="#i-arrow-right"/></svg></a>
+        <a class="btn r big buy pulse" href="https://app.lava.top/products/2cdbb9f8-e65b-443e-8d2c-4fea4c121e41" target="_blank" rel="noopener" data-ev="buy_hero">Получить доступ<svg class="ic"><use href="#i-arrow-right"/></svg></a>
       </div>
       <div class="hero-art">
         <img class="town" src="media/city-istanbul-l.webp" alt="Стамбул: Айя-София и набережная" width="1280" height="720">
@@ -495,14 +503,7 @@ footer{padding-block:28px calc(28px + 66px)}
 <section id="pain">
   <div class="wrap">
     <h2>Узнаёшь себя? <em>Если хотя бы один пункт про тебя, ты по адресу</em></h2>
-    <div class="can">
-      <article class="cn rv"><span class="ci"><svg class="ic"><use href="#i-headphones"/></svg></span><h3>Учебник понимаешь, а живую речь нет</h3><p>Турки говорят быстро, и разобрать, что они сказали, не получается.</p></article>
-      <article class="cn rv"><span class="ci"><svg class="ic"><use href="#i-puzzle"/></svg></span><h3>Слова знаешь, а фразу не собрать</h3><p>Пока ты складываешь предложение, собеседник уже ушёл.</p></article>
-      <article class="cn rv"><span class="ci"><svg class="ic"><use href="#i-map-pin"/></svg></span><h3>Живёшь в Турции, а к врачу с переводчиком</h3><p>И в банк, и в учреждения тоже кто-то должен идти с тобой.</p></article>
-      <article class="cn rv"><span class="ci"><svg class="ic"><use href="#i-brain"/></svg></span><h3>Выучила слова, через два дня всё забыла</h3><p>Слова есть, а повторять их по системе некому.</p></article>
-      <article class="cn rv"><span class="ci"><svg class="ic"><use href="#i-chart"/></svg></span><h3>Duolingo, YouTube, тетрадка, а прогресса нет</h3><p>Кусочки есть, а порядка, что учить сегодня, нет.</p></article>
-      <article class="cn rv"><span class="ci"><svg class="ic"><use href="#i-mic"/></svg></span><h3>Услышат акцент и сразу на английский</h3><p>Турки замечают акцент и переходят на другой язык.</p></article>
-    </div>
+    <div class="can"><article class="cn rv"><span class="ci"><svg class="ic"><use href="#i-headphones"/></svg></span><h3>Учебник понимаешь, а живую речь нет</h3><p>Турки говорят быстро и глотают звуки, и разобрать, что они сказали, не получается.</p></article><article class="cn rv"><span class="ci"><svg class="ic"><use href="#i-puzzle"/></svg></span><h3>Суффиксов много, а как их складывать, непонятно</h3><p>Длинные формы глаголов и порядок окончаний сливаются в кашу.</p></article><article class="cn rv"><span class="ci"><svg class="ic"><use href="#i-mic"/></svg></span><h3>Понимаешь, а сказать не можешь</h3><p>Слова знаешь, а фразу не собрать: пока складываешь предложение, собеседник уже ушёл.</p></article><article class="cn rv"><span class="ci"><svg class="ic"><use href="#i-mountain"/></svg></span><h3>После приложений застряла на A2</h3><p>Годами топчешься на одном уровне, и дальше Merhaba дело не идёт.</p></article><article class="cn rv"><span class="ci"><svg class="ic"><use href="#i-brain"/></svg></span><h3>Выучила слова, через два дня всё забыла</h3><p>Слова есть, а повторять их по системе некому.</p></article><article class="cn rv"><span class="ci"><svg class="ic"><use href="#i-layers"/></svg></span><h3>Duolingo, YouTube, тетрадка, а прогресса нет</h3><p>Кусочки есть, а порядка, что учить сегодня, нет.</p></article><article class="cn rv"><span class="ci"><svg class="ic"><use href="#i-cross"/></svg></span><h3>Живёшь в Турции, а к врачу с переводчиком</h3><p>И в банк, и в учреждения тоже кто-то должен идти с тобой.</p></article><article class="cn rv"><span class="ci"><svg class="ic"><use href="#i-users"/></svg></span><h3>Услышат акцент и сразу на английский</h3><p>Турки замечают акцент и переходят на другой язык, а говорить стыдно.</p></article><article class="cn rv"><span class="ci"><svg class="ic"><use href="#i-repeat"/></svg></span><h3>Каждый январь начинаешь заново</h3><p>Нет плана и нет видимого прогресса, поэтому бросаешь.</p></article></div>
   </div>
 </section>
 
@@ -567,7 +568,8 @@ footer{padding-block:28px calc(28px + 66px)}
       <figure class="brw"><div class="bar"><i></i><i></i><i></i></div><button type="button" class="zoom" aria-label="Увеличить: платформа A0-A1-A2"><img src="media/n-a0.webp" alt="Платформа A0-A1-A2: навигация, грамматика, лексика, подборка ресурсов" loading="lazy" width="1000" height="445"></button><figcaption>Платформа A0-A1-A2</figcaption></figure>
       <figure class="brw"><div class="bar"><i></i><i></i><i></i></div><button type="button" class="zoom" aria-label="Увеличить: платформа B1-B2-C1"><img src="media/n-b1.webp" alt="Платформа B1-B2-C1: навигация, грамматика, слова, подборка ресурсов" loading="lazy" width="1000" height="440"></button><figcaption>Платформа B1-B2-C1</figcaption></figure>
     </div>
-    <div class="tc mt"><a class="btn r big buy" href="https://t.me/timur_turkish" target="_blank" rel="noopener" data-ev="buy_inside">Получить доступ<svg class="ic"><use href="#i-arrow-right"/></svg></a></div>
+    <h3 class="c tc gap-top">Вот как это <em>выглядит</em> в Notion</h3><div class="gal two tall"><figure class="brw"><div class="bar"><i></i><i></i><i></i></div><button type="button" class="zoom" aria-label="Увеличить: Темы лексики с картинками"><img src="media/n-food.webp" alt="Лексика по темам: еда, ресторан, семья, больница, хобби, погода, гостиница, транспорт" loading="lazy" width="1100" height="570"></button><figcaption>Темы лексики с картинками</figcaption></figure><figure class="brw"><div class="bar"><i></i><i></i><i></i></div><button type="button" class="zoom" aria-label="Увеличить: Раздел со словами"><img src="media/n-words.webp" alt="Раздел со словами: знакомство, люди, семья" loading="lazy" width="1100" height="570"></button><figcaption>Раздел со словами</figcaption></figure><figure class="brw"><div class="bar"><i></i><i></i><i></i></div><button type="button" class="zoom" aria-label="Увеличить: Слова с транскрипцией"><img src="media/n-products.webp" alt="Таблица слов по теме Продукты: русский, турецкий и транскрипция" loading="lazy" width="1100" height="570"></button><figcaption>Слова с транскрипцией</figcaption></figure><figure class="brw"><div class="bar"><i></i><i></i><i></i></div><button type="button" class="zoom" aria-label="Увеличить: Знакомство на турецком"><img src="media/n-intro.webp" alt="Фразы для знакомства с транскрипцией кириллицей" loading="lazy" width="1100" height="570"></button><figcaption>Знакомство на турецком</figcaption></figure><figure class="brw"><div class="bar"><i></i><i></i><i></i></div><button type="button" class="zoom" aria-label="Увеличить: Подборка ресурсов"><img src="media/n-resources.webp" alt="Подборка ресурсов для уровня B1+: мультфильмы, ютуб, приложения, фильмы, подкасты, книги" loading="lazy" width="1100" height="570"></button><figcaption>Подборка ресурсов</figcaption></figure><figure class="brw"><div class="bar"><i></i><i></i><i></i></div><button type="button" class="zoom" aria-label="Увеличить: Бонусы и планирование"><img src="media/n-bonus.webp" alt="Бонусы, заметки и календарь для планирования процесса" loading="lazy" width="1100" height="570"></button><figcaption>Бонусы и планирование</figcaption></figure></div>
+<div class="tc mt"><a class="btn r big buy" href="https://app.lava.top/products/2cdbb9f8-e65b-443e-8d2c-4fea4c121e41" target="_blank" rel="noopener" data-ev="buy_inside">Получить доступ<svg class="ic"><use href="#i-arrow-right"/></svg></a></div>
   </div>
 </section>
 
@@ -575,17 +577,11 @@ footer{padding-block:28px calc(28px + 66px)}
   <div class="wrap">
     <h2>Под твою <em>цель</em></h2>
     <p class="sub c mt tc">Выбирай, зачем тебе турецкий, и начинай с нужных тем.</p>
-    <div class="can">
-      <article class="cn rv"><span class="ci"><svg class="ic"><use href="#i-house"/></svg></span><h3>Живу в Турции</h3><p>Врач, аренда, банк, ВНЖ, школа ребёнка. Решаешь дела сама, без переводчика.</p></article>
-      <article class="cn rv"><span class="ci"><svg class="ic"><use href="#i-tv"/></svg></span><h3>Смотрю сериалы</h3><p>Живые фразы, сокращения, сленг. Понимаешь актёров без субтитров.</p></article>
-      <article class="cn rv"><span class="ci"><svg class="ic"><use href="#i-users"/></svg></span><h3>Семья и партнёр</h3><p>Говоришь с семьёй мужа на их языке и становишься своей.</p></article>
-      <article class="cn rv"><span class="ci"><svg class="ic"><use href="#i-briefcase"/></svg></span><h3>Работа</h3><p>Собеседование, общение с коллегами, гайды для ресторана, отеля, магазина.</p></article>
-      <article class="cn rv"><span class="ci"><svg class="ic"><use href="#i-trophy"/></svg></span><h3>Экзамен TÖMER</h3><p>Тест уровня покажет, с какого места начинать подготовку.</p></article>
-      <article class="cn rv"><span class="ci"><svg class="ic"><use href="#i-flag"/></svg></span><h3>Говорю на казахском, узбекском, кыргызском</h3><p>Родной язык помогает: общие слова и похожая грамматика.</p></article>
-    </div>
+    <div class="can"><article class="cn rv"><span class="ci"><svg class="ic"><use href="#i-house"/></svg></span><h3>Живу в Турции</h3><p>Врач, аренда, банк, ВНЖ, школа ребёнка. Решаешь дела без переводчика.</p></article><article class="cn rv"><span class="ci"><svg class="ic"><use href="#i-volume-2"/></svg></span><h3>Смотрю сериалы</h3><p>Живые фразы, сокращения, сленг. Начинаешь понимать актёров и шутки без субтитров.</p></article><article class="cn rv"><span class="ci"><svg class="ic"><use href="#i-users"/></svg></span><h3>Семья и партнёр</h3><p>Хочешь говорить с семьёй партнёра на их языке, а не молчать и улыбаться.</p></article><article class="cn rv"><span class="ci"><svg class="ic"><use href="#i-flag"/></svg></span><h3>Говорю на казахском, узбекском, кыргызском</h3><p>Родной язык помогает: общие слова и похожая грамматика.</p></article><article class="cn rv"><span class="ci"><svg class="ic"><use href="#i-briefcase"/></svg></span><h3>Работа</h3><p>Собеседование, общение с коллегами, гайды для ресторана, отеля, магазина.</p></article><article class="cn rv"><span class="ci"><svg class="ic"><use href="#i-trophy"/></svg></span><h3>Экзамен TÖMER</h3><p>Тест уровня покажет, с какого места начинать подготовку.</p></article></div>
   </div>
 </section>
 
+<section id="result" class="sky"><div class="wrap"><h2>Что <em>изменится</em></h2><p class="sub c mt tc">Быстрые победы по шагам, а не один большой экзамен в конце.</p><div class="can"><article class="cn rv"><span class="ci"><svg class="ic"><use href="#i-sparkles"/></svg></span><h3>Первая неделя</h3><p>Представишься и расскажешь о себе.</p></article><article class="cn rv"><span class="ci"><svg class="ic"><use href="#i-map-pin"/></svg></span><h3>1–2 месяца</h3><p>Справишься в магазине, в кафе и в такси.</p></article><article class="cn rv"><span class="ci"><svg class="ic"><use href="#i-tv"/></svg></span><h3>4–6 месяцев</h3><p>Смотришь сериал с турецкими субтитрами.</p></article></div><h3 class="c tc gap-top">Было и <em>стало</em></h3><div class="ba"><div class="br rv"><p class="was"><b>Было</b>В кафе и на рынке объясняешься жестами и через переводчика</p><svg class="ic ar"><use href="#i-arrow-right"/></svg><p class="now"><b>Стало</b>Заказываешь, торгуешься и шутишь с продавцом без переводчика</p></div><div class="br rv"><p class="was"><b>Было</b>В учреждения идёшь с переводчиком</p><svg class="ic ar"><use href="#i-arrow-right"/></svg><p class="now"><b>Стало</b>ВНЖ, аренду, врача и школу ребёнка решаешь без помощников</p></div><div class="br rv"><p class="was"><b>Было</b>Сериал смотришь с русскими субтитрами</p><svg class="ic ar"><use href="#i-arrow-right"/></svg><p class="now"><b>Стало</b>Смотришь в оригинале и понимаешь шутки</p></div><div class="br rv"><p class="was"><b>Было</b>В семье партнёра молчишь и улыбаешься</p><svg class="ic ar"><use href="#i-arrow-right"/></svg><p class="now"><b>Стало</b>Участвуешь в разговоре, и тебя понимают</p></div><div class="br rv"><p class="was"><b>Было</b>Каждый январь начинаешь заново</p><svg class="ic ar"><use href="#i-arrow-right"/></svg><p class="now"><b>Стало</b>Видишь прогресс каждую неделю</p></div></div><p class="tr c tc mt">Это то, чего хотят от турецкого. Результат зависит от того, сколько и как ты занимаешься. Alterna даёт систему и план для самостоятельной учёбы, а живая практика с людьми пока остаётся за тобой.</p></div></section>
 <section id="author" class="sky">
   <div class="wrap">
     <div class="story">
@@ -627,14 +623,14 @@ footer{padding-block:28px calc(28px + 66px)}
         <li><svg class="ic"><use href="#i-check"/></svg><span>Трекер привычек, подборки ресурсов и бонусы</span></li>
       </ul>
       <div class="pc"><span class="key">$29.90</span><small>один раз, доступ навсегда</small></div>
-      <a class="btn r big buy" href="https://t.me/timur_turkish" target="_blank" rel="noopener" data-ev="buy_price">Получить доступ<svg class="ic"><use href="#i-arrow-right"/></svg></a>
+      <a class="btn r big buy" href="https://app.lava.top/products/2cdbb9f8-e65b-443e-8d2c-4fea4c121e41" target="_blank" rel="noopener" data-ev="buy_price">Получить доступ<svg class="ic"><use href="#i-arrow-right"/></svg></a>
       <p class="tr">Оплата через LavaTop: карты Kaspi, Halyk, Freedom.</p>
     </article>
 
     <div class="try card rv">
       <span class="bk" aria-hidden="true"><svg class="ic"><use href="#i-file"/></svg></span>
       <div><h3>Хочешь сначала попробовать?</h3><p class="bt"><svg class="ic"><use href="#i-file"/></svg><span lang="tr">Yeni Hitit 1. Yabancılar İçin Türkçe Ders Kitabı</span></p><p>Бесплатный учебник TÖMER для начинающих. Понравится, возвращайся за платформой.</p>
-        <a class="btn y" href="https://t.me/timur_turkish" target="_blank" rel="noopener" data-ev="book_price"><svg class="ic"><use href="#i-file"/></svg>Забрать книгу</a></div>
+        <a class="btn y" href="https://drive.google.com/file/d/1kASCBp178-6MiF6_MY_X_81BlbwrA0sf/view" target="_blank" rel="noopener" data-ev="book_price"><svg class="ic"><use href="#i-file"/></svg>Забрать книгу</a></div>
     </div>
   </div>
 </section>
@@ -642,14 +638,14 @@ footer{padding-block:28px calc(28px + 66px)}
 <section id="faq">
   <div class="wrap">
     <h2>Вопросы <em>перед покупкой</em></h2>
-    <div class="faq">
+    <div class="faq"><details class="qa"><summary><span>Турецкий слишком сложный?</span><svg class="ic"><use href="#i-chevron-down"/></svg></summary><p>Правила почти без исключений, читается как пишется, нет рода и артиклей. Суффиксы складываются как конструктор: корень плюс детали.</p></details>
       <details class="qa"><summary><span>Я совсем не знаю турецкий. Мне подойдёт?</span><svg class="ic"><use href="#i-chevron-down"/></svg></summary><p>Да. Платформа A0-A1-A2 начинается с нуля. Если база уже есть, пройди тест уровня и начни с B1-B2-C1.</p></details>
       <details class="qa"><summary><span>Мне за 40, память уже не та</span><svg class="ic"><use href="#i-chevron-down"/></svg></summary><p>В Alterna есть карточки с интервальным повторением: они возвращают слова, пока те не запомнятся. Учить понемногу легче, чем по часу раз в неделю.</p></details>
-      <details class="qa"><summary><span>У меня нет времени</span><svg class="ic"><use href="#i-chevron-down"/></svg></summary><p>Модули дорожной карты рассчитаны на 45–60 минут в день. Если получается меньше, иди в своём темпе: доступ навсегда, и ничего не сгорает.</p></details>
+      <details class="qa"><summary><span>Сколько времени нужно в день?</span><svg class="ic"><use href="#i-chevron-down"/></svg></summary><p>Модули дорожной карты рассчитаны на 45–60 минут в день. Если получается меньше, иди в своём темпе: доступ навсегда, и ничего не сгорает.</p></details>
       <details class="qa"><summary><span>Я уже бросала турецкий</span><svg class="ic"><use href="#i-chevron-down"/></svg></summary><p>Пропуски ничего не обнуляют. Вернись в любой день, открой дорожную карту и продолжай с того места, где остановилась.</p></details>
       <details class="qa"><summary><span>Зачем платить, если всё есть на YouTube?</span><svg class="ic"><use href="#i-chevron-down"/></svg></summary><p>На YouTube есть кусочки. В Alterna есть порядок: что учить сегодня и что завтра, плюс повторение и тест уровня.</p></details>
       <details class="qa"><summary><span>Можно с телефона?</span><svg class="ic"><use href="#i-chevron-down"/></svg></summary><p>Да, платформы открываются с телефона и с ноутбука. Раздел “Новая лексика” пока открывается только с компьютера и через аккаунт Google.</p></details>
-      <details class="qa"><summary><span>Это курс с преподавателем?</span><svg class="ic"><use href="#i-chevron-down"/></svg></summary><p>Нет. Это платформы для самостоятельных занятий. Остались вопросы? Напиши мне в <a href="https://t.me/timur_turkish" target="_blank" rel="noopener">Telegram</a>.</p></details>
+      <details class="qa"><summary><span>Научусь ли я говорить?</span><svg class="ic"><use href="#i-chevron-down"/></svg></summary><p>Alterna даёт систему и план: слова, грамматику, карточки и тест уровня. Говорить с живыми людьми пока нужно отдельно, платформа этого не заменяет.</p></details><details class="qa"><summary><span>Можно ли вернуть деньги?</span><svg class="ic"><use href="#i-chevron-down"/></svg></summary><p>Условия возврата прописаны в договоре оферты. Если остались вопросы, напиши мне в <a href="https://t.me/timur_turkish" target="_blank" rel="noopener">Telegram</a>.</p></details><details class="qa"><summary><span>Это курс с преподавателем?</span><svg class="ic"><use href="#i-chevron-down"/></svg></summary><p>Нет. Это платформы для самостоятельных занятий. Остались вопросы? Напиши мне в <a href="https://t.me/timur_turkish" target="_blank" rel="noopener">Telegram</a>.</p></details>
     </div>
   </div>
 </section>
@@ -658,13 +654,12 @@ footer{padding-block:28px calc(28px + 66px)}
   <div class="wrap">
     <div class="cta"><h2>Турецкий складывается в систему. <em>Начни сегодня</em></h2>
       <p>Две платформы от A0 до C1, объяснения по-русски, тест уровня и карточки с повторением. Один платёж, доступ навсегда.</p>
-      <a class="btn r big buy pulse" href="https://t.me/timur_turkish" target="_blank" rel="noopener" data-ev="buy_final">Получить доступ<svg class="ic"><use href="#i-arrow-right"/></svg></a>
+      <a class="btn r big buy pulse" href="https://app.lava.top/products/2cdbb9f8-e65b-443e-8d2c-4fea4c121e41" target="_blank" rel="noopener" data-ev="buy_final">Получить доступ<svg class="ic"><use href="#i-arrow-right"/></svg></a>
       <p class="tr">Остались вопросы? Напиши Тимуру в <a href="https://t.me/timur_turkish" target="_blank" rel="noopener">Telegram</a>.</p><i class="rib"></i></div>
   </div>
 </section>
 </main>
 <footer><div class="wrap"><a class="brand" href="#top"><img src="media/logo.svg" alt="" width="34" height="34"><span>Alterna Turkish<small>Гайды по турецкому 🇹🇷</small></span></a><p><a href="https://www.instagram.com/timur.turkish/" target="_blank" rel="noopener">@timur.turkish</a> · <a href="https://www.instagram.com/tima.turkish/" target="_blank" rel="noopener">@tima.turkish</a> · <a href="https://t.me/timur_turkish" target="_blank" rel="noopener">Telegram</a></p></div></footer>
-<div class="dock" id="dock" aria-hidden="true"><p><b>Alterna Turkish</b></p><a class="btn r buy" href="https://t.me/timur_turkish" target="_blank" rel="noopener" tabindex="-1" data-ev="buy_dock">Получить доступ</a></div>
 <dialog class="lb" id="lb" aria-label="Снимок крупно"><button type="button" class="ix" aria-label="Закрыть"><svg class="ic"><use href="#i-x"/></svg></button><img alt=""></dialog>
 
 <script>
@@ -734,10 +729,6 @@ function appInit(){
   var pio='IntersectionObserver' in window?new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.poster=e.target.dataset.poster; pio.unobserve(e.target); } }); },{rootMargin:'900px 0px'}):null;
   $$('video.vid').forEach(function(v){ v.muted=true; pio?pio.observe(v):(v.poster=v.dataset.poster); if(reduce) return; whenVisible(v,function(){ try{ v.preload='auto'; var p=v.play(); p&&p.catch(function(){}); }catch(e){} },function(){ try{ v.pause(); }catch(e){} }); });
 
-  /* sticky buy bar: after the first screen, hidden while the price or final button is on screen */
-  var dk=$('#dock'); if(dk&&'IntersectionObserver' in window){ var past=false, on={}; function up(){ var s=past&&!on.prices&&!on.final; dk.classList.toggle('show',s); dk.setAttribute('aria-hidden',!s); $('a',dk).tabIndex=s?0:-1; }
-    new IntersectionObserver(function(e){ past=!e[0].isIntersecting&&e[0].boundingClientRect.top<0; up(); }).observe($('.hero a.buy'));
-    [['prices','.pr.one'],['final','#final .cta']].forEach(function(p){ new IntersectionObserver(function(e){ on[p[0]]=e[0].isIntersecting; up(); }).observe($(p[1])); }); }
   if(G){ addEventListener('load',function(){ ScrollTrigger.refresh(); }); if(document.fonts&&document.fonts.ready) document.fonts.ready.then(function(){ ScrollTrigger.refresh(); }); }
 }
 if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',appInit); else appInit();
